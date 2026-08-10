@@ -34,7 +34,7 @@ about: `
 
     <div class="left">
 
-        <img src="images/profile.jpg" class="profile-img">
+        <img src="images/Profile.jpg" class="profile-img">
 
     </div>
 
