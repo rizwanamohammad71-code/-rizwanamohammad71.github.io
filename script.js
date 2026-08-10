@@ -5,7 +5,7 @@ home: `
 <div class="page fade">
 
     <div class="left">
-        <img src="images/main.jpg" class="profile-img">
+        <img src="./images/main.jpg" class="profile-img">
     </div>
 
     <div class="right">
@@ -34,7 +34,7 @@ about: `
 
     <div class="left">
 
-        <img src="images/Profile.jpg" class="profile-img">
+        <img src="./images/Profile.jpg" class="profile-img">
 
     </div>
 
