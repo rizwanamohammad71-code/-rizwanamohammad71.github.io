@@ -5,7 +5,7 @@ home: `
 <div class="page fade">
 
     <div class="left">
-        <img src="images/profile.jpg" class="profile-img">
+        <img src="images/main.jpg" class="profile-img">
     </div>
 
     <div class="right">
@@ -23,13 +23,6 @@ home: `
     Passionate about creating modern, responsive and interactive
     web applications.
 </p>
-    
-
-        <a href="assets/Rizwana_Resume.pdf"
-           class="resume-btn"
-           download>
-           Download Resume
-        </a>
 
     </div>
 
@@ -178,7 +171,7 @@ A modern personal portfolio built using HTML, CSS and JavaScript with dynamic pa
 <span class="tech">HTML • CSS • JavaScript</span>
 </div>
 
-<a href="#" class="resume-btn">View Project</a>
+<a href="https://rizwanamohammad71-code.github.io/-rizwanamohammad71.github.io/" class="resume-btn">View Project</a>
 
 </div>
 
@@ -195,7 +188,7 @@ A task manager where users can add, edit, delete and complete tasks using Local 
 <span class="tech">HTML • CSS • JavaScript</span>
 </div>
 
-<a href="#" class="resume-btn">View Project</a>
+<a href="https://rizwanamohammad71-code.github.io/Interactive-todo-list-app/" class="resume-btn">View Project</a>
 
 </div>
 
@@ -212,7 +205,7 @@ A responsive image gallery with category filters, search functionality and image
 <span class="tech">HTML • CSS • JavaScript</span>
 </div>
 
-<a href="#" class="resume-btn">View Project</a>
+<a href="https://rizwanamohammad71-code.github.io/Image-gallery/" class="resume-btn">View Project</a>
 
 </div>
 
@@ -430,7 +423,7 @@ contact: `
 
             <!-- GITHUB -->
             <a 
-                href="https://github.com/rizwanamohammad"
+                href="https://github.com/rizwanamohammad71-code/-rizwanamohammad71.github.io.git"
                 target="_blank"
                 class="contact-item social-item">
 
