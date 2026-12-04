@@ -1,56 +1,700 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rizwana Mohammad | Portfolio</title>
+    <meta name="description" content="Rizwana Mohammad's developer portfolio showcasing skills, projects, education and achievements.">
+    <meta name="author" content="Rizwana Mohammad">
 
-    <!-- CSS -->
+    <title>Rizwana Mohammad | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">  
 </head>
+
 <body>
 
-    <!-- Header -->
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- HEADER -->
     <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
 
-        <div class="logo">
-            <h2>Rizwana Mohammad</h2>
-        </div>
+            <a href="#home" class="logo" data-section="home">
+                Rizwana<span>.</span>
+            </a>
 
-        <nav class="navbar">
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation" aria-expanded="false"
+                aria-controls="nav-links">
+                <i class="fas fa-bars"></i>
+            </button>
 
-            <a href="#" class="nav-link active" data-page="home">Home</a>
-
-            <a href="#" class="nav-link" data-page="about">About</a>
-
-            <a href="#" class="nav-link" data-page="skills">Skills</a>
-
-            <a href="#" class="nav-link" data-page="projects">Projects</a>
-
-            <a href="#" class="nav-link" data-page="certificates">Certificates</a>
-
-            <a href="#" class="nav-link" data-page="contact">Contact</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active" data-section="home" aria-current="page">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
 
         </nav>
-
     </header>
 
-    <!-- Main Content -->
-    <main>
+    <main id="main-content">
 
-        <!-- JavaScript loads every section here -->
-        <div id="content-area"></div>
+        <!-- 1. HOME: EXISTING CONTENT PRESERVED -->
+        <section id="home" class="page-section hero active-section"
+            aria-labelledby="home-title">
+
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+
+                    <p class="hero-greeting">HELLO, I'M</p>
+
+                    <h1 id="home-title">
+                        Rizwana <span>Mohammad</span>
+                    </h1>
+
+                    <h2>
+                        Aspiring
+                        <span id="typing-text">Full Stack Developer</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        I'm a Computer Science Engineering student passionate
+                        about web development, problem-solving and creating
+                        meaningful digital experiences.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <button class="btn btn-primary"
+                            type="button" data-target="projects">
+                            Explore My Work
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+
+                        <button class="btn btn-outline"
+                            type="button" data-target="contact">
+                            Contact Me
+                        </button>
+
+                    </div>
+
+                    <div class="social-links">
+
+                        <a href="https://linkedin.com/in/rizwanamohammad"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="https://github.com/rizwanamohammad71-code"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+                        <a href="mailto:rizwanamohammad71@gmail.com"
+                            aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <img src="images/main.jpg"
+                            alt="Profile photograph of Rizwana Mohammad">
+                    </div>
+
+                    <div class="floating-tag">
+                        <i class="fas fa-code"></i>
+                        Building & Learning
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+<!-- 2. ABOUT -->
+<section id="about" class="page-section content-section"
+    aria-labelledby="about-title" hidden>
+
+    <div class="container">
+
+        <div class="about-main">
+
+            <!-- LEFT CONTENT -->
+            <div class="about-left">
+
+                <div class="section-heading">
+                    <p class="section-subtitle">GET TO KNOW ME</p>
+                    <h2 id="about-title">About <span>Me</span></h2>
+                    <p>A little about my journey and ambitions.</p>
+                </div>
+
+                <div class="about-text">
+
+                    <span class="about-tag">
+                        ASPIRING FULL STACK DEVELOPER
+                    </span>
+
+                    <h3>Hello, I'm <span>Rizwana!</span></h3>
+
+                    <p>
+                        I'm Rizwana Mohammad, a Computer Science
+                        Engineering student at Vaagdevi Engineering College.
+                    </p>
+
+                    <p>
+                        I'm passionate about frontend and full-stack
+                        development. I enjoy exploring new technologies,
+                        strengthening my programming skills, and building
+                        practical projects.
+                    </p>
+
+                    <p>
+                        My goal is to become a skilled software developer,
+                        gain industry experience and create meaningful
+                        technology solutions.
+                    </p>
+
+                    <button class="btn btn-primary"
+                        type="button" data-target="contact">
+                        Let's Connect
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT IMAGE - NATURAL, NO FRAME -->
+            <div class="about-image">
+                <img src="images/about.jpeg"
+                     alt="Rizwana working on a laptop">
+            </div>
+
+        </div>
+
+        <!-- EDUCATION -->
+        <div class="education-section">
+
+            <h3 class="education-heading">
+                <i class="fas fa-graduation-cap"></i>
+                My Education
+            </h3>
+
+            <div class="education-details">
+
+                <div class="education-item">
+                    <i class="fas fa-university"></i>
+                    <div>
+                        <h4>B.Tech - Computer Science Engineering</h4>
+                        <p>Vaagdevi Engineering College</p>
+                    </div>
+                </div>
+
+                <div class="education-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <div>
+                        <h4>Academic Journey</h4>
+                        <p>3rd Year (3-2) | Expected Graduation: 2028</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+        <!-- 3. SKILLS -->
+        <section id="skills" class="page-section content-section"
+            aria-labelledby="skills-title" hidden>
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2 id="skills-title">My <span>Skills</span></h2>
+                    <p>Technologies and tools I'm learning and using in my development journey.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Frontend Development</h3>
+                        <ul>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>Bootstrap 5</li>
+                            <li>React</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Programming</h3>
+                        <ul>
+                            <li>C Programming</li>
+                            <li>Python</li>
+                            <li>Java Fundamentals</li>
+                            <li>Problem Solving</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>Database</h3>
+                        <ul>
+                            <li>SQL</li>
+                            <li>MySQL</li>
+                            <li>Database Fundamentals</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Tools & Technologies</h3>
+                        <ul>
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>Visual Studio Code</li>
+                            <li>Node.js</li>
+                            <li>XAMPP</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+<!-- 4. PROJECTS -->
+<section id="projects" class="page-section content-section"
+    aria-labelledby="projects-title" hidden>
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-subtitle">MY RECENT WORK</p>
+            <h2 id="projects-title">My <span>Projects</span></h2>
+            <p>Explore my projects and development journey.</p>
+        </div>
+
+        <div class="project-slider">
+
+            <!-- SLIDE 1 -->
+            <div class="project-slide active-slide">
+
+                <!-- PROJECT 1: PORTFOLIO -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="images/portfolio.png"
+                            alt="Personal portfolio website">
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>Personal Portfolio Website</h3>
+
+                        <p>
+                            A responsive portfolio website showcasing my
+                            introduction, technical skills, projects and
+                            achievements.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a class="project-link"
+                            href="https://rizwanamohammad71-code.github.io/-rizwanamohammad71.github.io/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            View Project
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- PROJECT 2: TO-DO LIST -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="images/todolist.png"
+                            alt="To-do list application">
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>To-Do List Application</h3>
+
+                        <p>
+                            A task management application that allows users
+                            to add, manage and delete tasks using JavaScript
+                            and local storage.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a class="project-link"
+                            href="https://rizwanamohammad71-code.github.io/Interactive-todo-list-app/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            View Project
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+                </article>
+
+            </div>
+
+
+            <!-- SLIDE 2 -->
+            <div class="project-slide">
+
+                <!-- PROJECT 3: IMAGE GALLERY -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="images/gallery.png"
+                            alt="Interactive image gallery">
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>Image Gallery</h3>
+
+                        <p>
+                            An interactive image gallery with categories,
+                            filtering and image viewing functionality.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a class="project-link"
+                            href="https://rizwanamohammad71-code.github.io/Image-gallery/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            View Project
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- COMING SOON -->
+                <article class="project-card project-coming-soon">
+
+                    <div class="project-placeholder">
+                        <img src="images/futureproject.png"
+                            alt="Upcoming development projects">
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>More Projects Coming Soon</h3>
+
+                        <p>
+                            I'm continuously learning and building new
+                            projects to improve my development skills.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Learning</span>
+                            <span>Development</span>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+
+
+        <!-- SLIDER CONTROLS -->
+        <div class="project-controls">
+
+            <button type="button" id="project-prev"
+                aria-label="Previous projects" disabled>
+                <i class="fas fa-arrow-left"></i>
+            </button>
+
+            <span id="project-page">1 / 2</span>
+
+            <button type="button" id="project-next"
+                aria-label="Next projects">
+                <i class="fas fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+</section>
+
+
+        <!-- 5. CERTIFICATES -->
+        <section id="certificates" class="page-section content-section"
+            aria-labelledby="certificates-title" hidden>
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-subtitle">MY ACHIEVEMENTS</p>
+                    <h2 id="certificates-title">My <span>Certificates</span></h2>
+                    <p>Certifications, learning experiences and achievements.</p>
+                </div>
+
+                <div class="certificates-grid">
+
+                    <a class="certificate-card"
+                        href="images/java.jpg"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <div class="certificate-image">
+                            <img src="images/java.jpg"
+                                alt="Java Programming certificate">
+                        </div>
+                        <div class="certificate-content">
+                            <h3>Java Programming</h3>
+                            <p>The Java Language - Coursera</p>
+                            <span class="certificate-type">View Certificate</span>
+                        </div>
+                    </a>
+
+
+                    <a class="certificate-card"
+                        href="images/Forage.jpg"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <div class="certificate-image">
+                            <img src="images/Forage.jpg"
+                                alt="Forage Software Development certificate">
+                        </div>
+                        <div class="certificate-content">
+                            <h3>Software Development</h3>
+                            <p>Forage Software Development Simulation</p>
+                            <span class="certificate-type">View Certificate</span>
+                        </div>
+                    </a>
+
+
+                    <a class="certificate-card"
+                        href="images/SIH.jpg"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <div class="certificate-image">
+                            <img src="images/SIH.jpg"
+                                alt="College hackathon participation certificate">
+                        </div>
+                        <div class="certificate-content">
+                            <h3>College Hackathons</h3>
+                            <p>Participation in college-level hackathons.</p>
+                            <span class="certificate-type">View Certificate</span>
+                        </div>
+                    </a>
+
+
+                    <a class="certificate-card"
+                        href="images/STEM.jpg"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <div class="certificate-image">
+                            <img src="images/STEM.jpg"
+                                alt="Genpact STEM for Her recognition">
+                        </div>
+                        <div class="certificate-content">
+                            <h3>Genpact Scholar</h3>
+                            <p>STEM for Her - Scholarship and Mentorship Program</p>
+                            <span class="certificate-type">View Certificate</span>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 6. CONTACT: EXISTING CONTENT PRESERVED -->
+        <section id="contact" class="page-section content-section"
+            aria-labelledby="contact-title" hidden>
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-subtitle">GET IN TOUCH</p>
+                    <h2 id="contact-title">Contact <span>Me</span></h2>
+                    <p>
+                        Have a project idea or opportunity?
+                        I'd love to hear from you.
+                    </p>
+                </div>
+
+                <div class="contact-content">
+
+                    <div class="contact-info">
+
+                        <h3>Let's Connect</h3>
+                        <p>
+                            Feel free to reach out through email
+                            or connect with me on professional platforms.
+                        </p>
+
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:rizwanamohammad71@gmail.com">
+                                    rizwanamohammad71@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <a href="https://linkedin.com/in/rizwanamohammad"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Connect on LinkedIn
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/rizwanamohammad71-code"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Explore my repositories
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <form id="contact-form" class="contact-form" novalidate>
+
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name"
+                                placeholder="Enter your name" required>
+                            <small class="error-message" id="name-error"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email"
+                                placeholder="Enter your email" required>
+                            <small class="error-message" id="email-error"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="Internship">Internship Opportunity</option>
+                                <option value="Project">Project Collaboration</option>
+                                <option value="Feedback">Portfolio Feedback</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <fieldset class="form-group">
+                            <legend>Preferred Contact Method</legend>
+
+                            <label class="choice-label">
+                                <input type="radio" name="contact-method"
+                                    value="Email" required>
+                                Email
+                            </label>
+
+                            <label class="choice-label">
+                                <input type="radio" name="contact-method"
+                                    value="LinkedIn">
+                                LinkedIn
+                            </label>
+                        </fieldset>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5"
+                                placeholder="Write your message..." required></textarea>
+                            <small class="error-message" id="message-error"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="choice-label">
+                                <input type="checkbox" id="consent"
+                                    name="consent" required>
+                                I agree to be contacted regarding this message.
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Send Message
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+
+                        <p id="form-status" role="status" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
 
     </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>
+            © <span id="current-year">2026</span>
+            Rizwana Mohammad.
+            Designed and developed with care.
+        </p>
+    </footer>
 
     <script src="script.js"></script>
 
