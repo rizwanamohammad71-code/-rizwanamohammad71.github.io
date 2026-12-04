@@ -1008,7 +1008,7 @@ img {
         border-bottom: 1px solid var(--accent-color);
     }
 
-    .nav-links.open {
+    .nav-links.active {
         display: flex;
     }
 
