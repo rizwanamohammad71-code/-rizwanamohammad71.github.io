@@ -203,39 +203,147 @@ document.addEventListener("DOMContentLoaded", () => {
 
         typeEffect();
     }
+// Contact form validation
+const contactForm = document.querySelector("#contact-form");
 
-    // Contact form validation
-    const contactForm = document.querySelector("#contact-form");
+if (contactForm) {
+    const nameInput = contactForm.querySelector('[name="name"]');
+    const emailInput = contactForm.querySelector('[name="email"]');
+    const subjectInput = contactForm.querySelector('[name="subject"]');
+    const contactMethodInputs = contactForm.querySelectorAll('[name="contact-method"]');
+    const messageInput = contactForm.querySelector('[name="message"]');
+    const consentInput = contactForm.querySelector('[name="consent"]');
+    const formStatus = contactForm.querySelector("#form-status");
 
-    if (contactForm) {
-        contactForm.addEventListener("submit", event => {
-            event.preventDefault();
+    const setError = (input, errorId, message) => {
+        const errorElement = contactForm.querySelector(`#${errorId}`);
 
-            if (!contactForm.checkValidity()) {
-                contactForm.reportValidity();
-                return;
+        if (errorElement) {
+            errorElement.textContent = message;
+        }
+
+        if (input) {
+            input.setAttribute("aria-invalid", message ? "true" : "false");
+        }
+    };
+
+    const clearError = (input, errorId) => {
+        setError(input, errorId, "");
+    };
+
+    contactForm.addEventListener("submit", event => {
+        event.preventDefault();
+
+        let isValid = true;
+
+        const name = nameInput.value.trim();
+        const email = emailInput.value.trim();
+        const subject = subjectInput.value;
+        const contactMethod = contactForm.querySelector(
+            '[name="contact-method"]:checked'
+        );
+        const message = messageInput.value.trim();
+
+        // Name validation
+        if (!name) {
+            setError(nameInput, "name-error", "Please enter your name.");
+            isValid = false;
+        } else {
+            clearError(nameInput, "name-error");
+        }
+
+        // Email validation
+        if (!email) {
+            setError(emailInput, "email-error", "Please enter your email.");
+            isValid = false;
+        } else if (emailInput.validity.typeMismatch) {
+            setError(emailInput, "email-error", "Please enter a valid email address.");
+            isValid = false;
+        } else {
+            clearError(emailInput, "email-error");
+        }
+
+        // Subject validation
+        if (!subject) {
+            setError(subjectInput, "subject-error", "Please select a subject.");
+            isValid = false;
+        } else {
+            clearError(subjectInput, "subject-error");
+        }
+
+        // Contact method validation
+        if (!contactMethod) {
+            setError(contactMethodInputs[0], "contact-method-error", "Please choose a contact method.");
+            isValid = false;
+        } else {
+            clearError(contactMethodInputs[0], "contact-method-error");
+        }
+
+        // Message validation
+        if (!message) {
+            setError(messageInput, "message-error", "Please enter your message.");
+            isValid = false;
+        } else {
+            clearError(messageInput, "message-error");
+        }
+
+        // Consent validation
+        if (!consentInput.checked) {
+            setError(consentInput, "consent-error", "Please give your consent.");
+            isValid = false;
+        } else {
+            clearError(consentInput, "consent-error");
+        }
+
+        if (!isValid) {
+            if (formStatus) {
+                formStatus.textContent = "Please correct the highlighted fields.";
             }
+            return;
+        }
 
-            const name = contactForm.querySelector('[name="name"]')?.value.trim();
-            const email = contactForm.querySelector('[name="email"]')?.value.trim();
-            const message = contactForm.querySelector('[name="message"]')?.value.trim();
+        if (formStatus) {
+            formStatus.textContent =
+                "Your form details passed validation successfully!";
+        }
 
-            if (!name || !email || !message) {
-                alert("Please fill in all required fields.");
-                return;
-            }
+        contactForm.reset();
 
-            alert(`Thank you, ${name}! Your form details have been validated.`);
-
-            contactForm.reset();
+        // Clear validation messages after reset
+        contactForm.querySelectorAll(".error-message").forEach(error => {
+            error.textContent = "";
         });
-    }
 
-    // Update footer year if the element exists
-    const yearElement = document.querySelector("#current-year");
+        contactForm.querySelectorAll('[aria-invalid="true"]').forEach(input => {
+            input.removeAttribute("aria-invalid");
+        });
+    });
 
-    if (yearElement) {
-        yearElement.textContent = new Date().getFullYear();
-    }
+    // Clear individual errors when the user edits a field
+    nameInput.addEventListener("input", () =>
+        clearError(nameInput, "name-error")
+    );
 
+    emailInput.addEventListener("input", () =>
+        clearError(emailInput, "email-error")
+    );
+
+    subjectInput.addEventListener("change", () =>
+        clearError(subjectInput, "subject-error")
+    );
+
+    contactMethodInputs.forEach(input => {
+        input.addEventListener("change", () =>
+            clearError(contactMethodInputs[0], "contact-method-error")
+        );
+    });
+
+    messageInput.addEventListener("input", () =>
+        clearError(messageInput, "message-error")
+    );
+
+    consentInput.addEventListener("change", () =>
+        clearError(consentInput, "consent-error")
+    );
+}
 });

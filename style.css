@@ -895,7 +895,27 @@ img {
     font-size: 0.75rem;
     color: var(--accent-color);
 }
+/* CONTACT FORM VALIDATION */
+#contact .error-message {
+    display: block;
+    min-height: 16px;
+    margin-top: 4px;
+    color: #ff6b6b;
+    font-size: 0.75rem;
+    line-height: 1.4;
+}
 
+#contact .contact-form input[aria-invalid="true"],
+#contact .contact-form select[aria-invalid="true"],
+#contact .contact-form textarea[aria-invalid="true"] {
+    border: 1px solid #ff6b6b;
+    outline: none;
+}
+
+#contact #form-status {
+    margin-top: 10px;
+    font-size: 0.85rem;
+}
 /* Tablet and mobile */
 
 @media (max-width: 800px) {
