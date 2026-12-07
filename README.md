@@ -21,7 +21,7 @@ interested in web development.
 - Responsive design
 
 ## Live Website
-https://rizwanamohammad71.github.io/
+https://rizwanamohammad71-code.github.io/-rizwanamohammad71.github.io/
 
 ## Repository
 This project showcases my skills and projects.
