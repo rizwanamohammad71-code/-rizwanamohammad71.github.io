@@ -1019,14 +1019,13 @@ img {
 
 @media (max-width: 1000px) {
 
-.hero-grid {
-    display: grid;
-    grid-template-columns: 1.3fr 0.7fr;
-    align-items: center;
-    gap: 80px;
-    min-height: 100%;
-}
-}
+    .hero-grid {
+        display: grid;
+        grid-template-columns: 1.3fr 0.7fr;
+        align-items: center;
+        gap: 80px;
+        min-height: 100%;
+    }
 
     .skills-grid,
     .certificates-grid {
@@ -1040,6 +1039,7 @@ img {
     .nav-link {
         font-size: 0.82rem;
     }
+
 }
 
 
