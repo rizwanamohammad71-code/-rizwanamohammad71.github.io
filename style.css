@@ -398,7 +398,54 @@ img {
     color: var(--accent-color);
     margin-right: 8px;
 }
+/* Home Profile Image Enhancement */
 
+.hero-image::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: min(420px, 95%);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(255, 87, 34, 0.20),
+        rgba(255, 87, 34, 0.07) 45%,
+        transparent 70%
+    );
+    filter: blur(12px);
+    transform: translate(-50%, -50%);
+    animation: heroGlow 5s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.image-frame {
+    position: relative;
+    z-index: 1;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.hero-image:hover .image-frame {
+    transform: translateY(-6px);
+    box-shadow: 0 0 45px rgba(255, 87, 34, 0.3);
+}
+
+.floating-tag {
+    z-index: 2;
+}
+
+@keyframes heroGlow {
+    0%, 100% {
+        opacity: 0.7;
+        transform: translate(-50%, -50%) scale(0.95);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.06);
+    }
+}
 
 /* ========================================
    7. COMMON SECTION HEADING
@@ -972,9 +1019,14 @@ img {
 
 @media (max-width: 1000px) {
 
-    .hero-grid {
-        gap: 35px;
-    }
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 80px;
+    min-height: 100%;
+}
+}
 
     .skills-grid,
     .certificates-grid {
@@ -1590,4 +1642,7 @@ textarea:focus-visible {
     .project-card {
         padding: 20px;
     }
+}
+.project-slide[hidden] {
+    display: none !important;
 }
